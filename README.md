@@ -236,3 +236,6 @@ No branch:
 
 ## Evaluation
 The project uses "LLM-as-a-Judge" methodology. We use a larger, more capable model (Llama 3) to evaluate the quality of the fine-tuned GPT-2's responses on a scale of 0 to 100, comparing them against the ground-truth outputs in the test dataset.
+
+![Evaluation Results](IFT2.png)
+
